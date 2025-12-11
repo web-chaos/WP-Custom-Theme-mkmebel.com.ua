@@ -1,0 +1,40 @@
+jQuery(document).ready(function($){
+
+	var form = $('.form-send-mail'),
+	action = form.attr('action'),
+	method = form.attr('method');
+
+	$('form').on( 'submit', function(e){
+		e.preventDefault();
+		
+		var formData = new FormData($('form')[0]);
+
+		var fileInput = $("input[name=file]");
+
+		fileInput.on( 'change', function (e) {
+			let files = e.currentTarget.files;
+			formData.append("file", $("input[name=file]").files);
+
+			console.log(formData);
+		} );
+		
+
+		return;
+
+
+		$.ajax({
+			type: $(this).attr('method'),
+			url: $(this).attr('action'),
+			data: formData,
+			contenType: false,
+			cache: false,
+			processData: false,
+			success: function ( data ) {
+				console.log( data );
+			}
+		});
+	
+		return false;
+	});
+
+});

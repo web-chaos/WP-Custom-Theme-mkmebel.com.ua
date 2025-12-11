@@ -1,0 +1,950 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: mk v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2021-11-17 15:52:43+0000\n"
+"Last-Translator: admin <webchaosdev@gmail.com>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: CSL v1.x\n"
+"X-Poedit-Language: English\n"
+"X-Poedit-Country: UNITED STATES\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;\n"
+"X-Poedit-Basepath: ../\n"
+"X-Poedit-Bookmarks: \n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Textdomain-Support: yes"
+
+#: 404.php:17
+#@ mk
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:21
+#@ mk
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: 404.php:30
+#@ mk
+msgid "Most Used Categories"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: 404.php:48
+#, php-format
+#@ mk
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#. translators: 1: title.
+#: comments.php:35
+#, php-format
+#@ mk
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:41
+#, php-format
+#@ mk
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:68
+#@ mk
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:55
+#@ mk
+msgid "MK. ALL RIGHTS RESERVED."
+msgstr ""
+
+#: footer.php:56
+#: footer.php:129
+#: template-parts/gutenberg/mk_big_image_text.php:36
+#@ mk
+msgid "EST. 2009"
+msgstr ""
+
+#: footer.php:61
+#: footer.php:130
+#@ mk
+msgid "Furniture atelier <br>by Mykyta Kuznetsov"
+msgstr ""
+
+#: footer.php:62
+#@ mk
+msgid "design by go design"
+msgstr ""
+
+#: footer.php:85
+#@ mk
+msgid "Menu"
+msgstr ""
+
+#: functions.php:53
+#@ mk
+msgid "Primary"
+msgstr ""
+
+#: functions.php:54
+#@ mk
+msgid "Language"
+msgstr ""
+
+#: functions.php:159
+#@ mk
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:161
+#@ mk
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:423
+#: functions.php:458
+#@ default
+msgid "Code"
+msgstr ""
+
+#: functions.php:424
+#: functions.php:459
+#: inc/custom-post-type-catalog.php:17
+#: inc/custom-post-type-projects.php:17
+#@ default
+msgid "Title"
+msgstr ""
+
+#: functions.php:425
+#: functions.php:460
+#@ default
+msgid "Tags"
+msgstr ""
+
+#: functions.php:426
+#: functions.php:461
+#@ default
+msgid "Категория"
+msgstr ""
+
+#: functions.php:427
+#: functions.php:462
+#@ default
+msgid "Date"
+msgstr ""
+
+#: functions.php:443
+#@ default
+msgid "Добавьте код проекту"
+msgstr ""
+
+#: functions.php:478
+#@ default
+msgid "Добавьте код объекту"
+msgstr ""
+
+#: header.php:40
+#@ mk
+msgid "Submit an application"
+msgstr ""
+
+#: inc/calculator-form.php:25
+#@ mk
+msgid "Your name*"
+msgstr ""
+
+#: inc/calculator-form.php:29
+#@ mk
+msgid "Phone*"
+msgstr ""
+
+#: inc/calculator-form.php:33
+#@ mk
+msgid "E-mail*"
+msgstr ""
+
+#: inc/calculator-form.php:37
+#@ mk
+msgid "Add a comment*"
+msgstr ""
+
+#: inc/calculator-form.php:49
+#: single-object.php:134
+#@ mk
+msgid "Application for miscalculation"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:6
+#: inc/custom-post-type-catalog.php:9
+#@ default
+msgctxt "mk"
+msgid "Catalog categories"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:10
+#@ default
+msgctxt "taxonomy singular name"
+msgid "Catalog categories"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:11
+#@ default
+msgid "Catalog category"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:12
+#@ default
+msgid "All categoty catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:13
+#@ default
+msgid "Edit category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:14
+#@ default
+msgid "Show category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:15
+#@ default
+msgid "Refresh category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:16
+#@ default
+msgid "Add new category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:18
+#: inc/custom-post-type-projects.php:18
+#@ default
+msgid "Parent"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:19
+#: inc/custom-post-type-projects.php:19
+#@ default
+msgid "Parents:"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:20
+#@ default
+msgid "Search category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:25
+#@ default
+msgid "Not found category object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:66
+#: inc/custom-post-type-catalog.php:68
+#@ mk
+msgctxt "Post Type General Name"
+msgid "Catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:69
+#@ mk
+msgctxt "Post Type Singular Name"
+msgid "Catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:70
+#@ mk
+msgid "Add new object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:71
+#@ mk
+msgid "Add object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:72
+#@ mk
+msgid "Edit object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:73
+#@ mk
+msgid "New object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:74
+#@ mk
+msgid "Show object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:75
+#@ mk
+msgid "Search catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:76
+#: inc/custom-post-type-catalog.php:77
+#@ mk
+msgid "Catalog not found"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:79
+#@ mk
+msgid "All Catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:80
+#@ mk
+msgid "Catalog archive"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:81
+#@ mk
+msgid "Past object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:82
+#: inc/custom-post-type-projects.php:82
+#@ default
+msgctxt "mk"
+msgid "Load for:"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:83
+#@ mk
+msgid "object thumbnail"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:84
+#: inc/custom-post-type-projects.php:84
+#@ mk
+msgid "Add thumbnail"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:85
+#: inc/custom-post-type-projects.php:85
+#@ mk
+msgid "Remove thumbnail"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:86
+#: inc/custom-post-type-projects.php:86
+#@ mk
+msgid "Use thumbnail"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:87
+#@ mk
+msgid "Catalog"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:88
+#@ mk
+msgid "object"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:89
+#@ mk
+msgid "Catalog lists"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:90
+#: inc/custom-post-type-projects.php:90
+#@ mk
+msgid "Page navigation"
+msgstr ""
+
+#: inc/custom-post-type-catalog.php:91
+#: inc/custom-post-type-projects.php:91
+#: taxonomy-catalog.php:70
+#: taxonomy-catalog.php:93
+#@ mk
+msgid "Filter"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:6
+#: inc/custom-post-type-projects.php:9
+#@ default
+msgctxt "mk"
+msgid "Projects categories"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:10
+#@ default
+msgctxt "taxonomy singular name"
+msgid "Projects categories"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:11
+#@ default
+msgid "Projects category"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:12
+#@ default
+msgid "All categoty projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:13
+#@ default
+msgid "Edit category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:14
+#@ default
+msgid "Show category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:15
+#@ default
+msgid "Refresh category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:16
+#@ default
+msgid "Add new category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:20
+#@ default
+msgid "Search category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:25
+#@ default
+msgid "Not found category project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:66
+#: inc/custom-post-type-projects.php:68
+#@ mk
+msgctxt "Post Type General Name"
+msgid "Projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:69
+#@ mk
+msgctxt "Post Type Singular Name"
+msgid "Projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:70
+#@ mk
+msgid "Add new project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:71
+#@ mk
+msgid "Add project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:72
+#@ mk
+msgid "Edit project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:73
+#@ mk
+msgid "New project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:74
+#@ mk
+msgid "Show project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:75
+#@ mk
+msgid "Search projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:76
+#: inc/custom-post-type-projects.php:77
+#@ mk
+msgid "Projects not found"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:79
+#@ mk
+msgid "All Projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:80
+#@ mk
+msgid "Projects archive"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:81
+#@ mk
+msgid "Past project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:83
+#@ mk
+msgid "Project thumbnail"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:87
+#@ mk
+msgid "Projects"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:88
+#@ mk
+msgid "Project"
+msgstr ""
+
+#: inc/custom-post-type-projects.php:89
+#@ mk
+msgid "Projects lists"
+msgstr ""
+
+#: inc/gutenberg.php:9
+#@ default
+msgid "MK Big Image and Text"
+msgstr ""
+
+#: inc/gutenberg.php:10
+#@ default
+msgid "A custom slider block."
+msgstr ""
+
+#: inc/gutenberg.php:28
+#@ default
+msgid "MK Video"
+msgstr ""
+
+#: inc/gutenberg.php:29
+#@ default
+msgid "A custom video block."
+msgstr ""
+
+#: inc/gutenberg.php:46
+#@ default
+msgid "MK Last projects"
+msgstr ""
+
+#: inc/gutenberg.php:47
+#@ default
+msgid "A custom last projects block."
+msgstr ""
+
+#: inc/gutenberg.php:65
+#@ default
+msgid "MK Contact Block"
+msgstr ""
+
+#: inc/gutenberg.php:66
+#@ default
+msgid "A custom contact block."
+msgstr ""
+
+#: inc/gutenberg.php:83
+#@ default
+msgid "MK About text and photo"
+msgstr ""
+
+#: inc/gutenberg.php:84
+#@ default
+msgid "A custom text and photo block."
+msgstr ""
+
+#: inc/gutenberg.php:94
+#@ default
+msgid "MK Single Image"
+msgstr ""
+
+#: inc/gutenberg.php:95
+#@ default
+msgid "A custom image block."
+msgstr ""
+
+#: inc/gutenberg.php:105
+#@ default
+msgid "MK Project info"
+msgstr ""
+
+#: inc/gutenberg.php:106
+#@ default
+msgid "A custom project block."
+msgstr ""
+
+#: inc/gutenberg.php:116
+#@ default
+msgid "MK Project steps"
+msgstr ""
+
+#: inc/gutenberg.php:117
+#@ default
+msgid "A custom project steps block."
+msgstr ""
+
+#: inc/send-mail copy.php:118
+#@ mk
+msgid "Сообщение принято"
+msgstr ""
+
+#: inc/send-mail copy.php:122
+#@ mk
+msgid "Отправка не удалась"
+msgstr ""
+
+#: inc/template-functions.php:46
+#@ mk
+msgid "MK Blocks"
+msgstr ""
+
+#. translators: %s: post date.
+#: inc/template-tags.php:30
+#, php-format
+#@ mk
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#. translators: %s: post author.
+#: inc/template-tags.php:46
+#, php-format
+#@ mk
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:63
+#@ mk
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of categories.
+#: inc/template-tags.php:66
+#, php-format
+#@ mk
+msgid "Posted in %1$s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:70
+#@ mk
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of tags.
+#: inc/template-tags.php:73
+#, php-format
+#@ mk
+msgid "Tagged %1$s"
+msgstr ""
+
+#. translators: %s: post title
+#: inc/template-tags.php:83
+#, php-format
+#@ mk
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:100
+#: template-parts/content-page.php:39
+#, php-format
+#@ mk
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/theme-customizer.php:11
+#@ mk
+msgid "MK Theme Settings"
+msgstr ""
+
+#: inc/theme-customizer.php:20
+#@ mk
+msgid "Header Settings"
+msgstr ""
+
+#: inc/theme-customizer.php:34
+#@ mk
+msgid "Choose Contact Page"
+msgstr ""
+
+#: inc/theme-customizer.php:46
+#@ mk
+msgid "Contact form settings"
+msgstr ""
+
+#: inc/theme-customizer.php:58
+#@ mk
+msgid "Show contact form popup"
+msgstr ""
+
+#: inc/theme-customizer.php:69
+#@ mk
+msgid "Form title"
+msgstr ""
+
+#: inc/theme-customizer.php:80
+#@ mk
+msgid "Add text for popup"
+msgstr ""
+
+#: inc/theme-customizer.php:92
+#@ mk
+msgid "Form success title"
+msgstr ""
+
+#: inc/theme-customizer.php:103
+#@ mk
+msgid "Add text for success popup"
+msgstr ""
+
+#: inc/theme-customizer.php:114
+#@ mk
+msgid "Contacts Settings"
+msgstr ""
+
+#: inc/theme-customizer.php:134
+#@ mk
+msgid "Email"
+msgstr ""
+
+#: inc/theme-customizer.php:154
+#@ mk
+msgid "Phone"
+msgstr ""
+
+#: inc/theme-customizer.php:174
+#@ mk
+msgid "Vider"
+msgstr ""
+
+#: inc/theme-customizer.php:194
+#@ mk
+msgid "Telegram"
+msgstr ""
+
+#: inc/theme-customizer.php:214
+#@ mk
+msgid "Instagram"
+msgstr ""
+
+#: inc/theme-customizer.php:234
+#@ mk
+msgid "Facebook"
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:21
+#, php-format
+#@ mk
+msgid "Search Results for: %s"
+msgstr ""
+
+#: single-object.php:75
+#@ mk
+msgid "Sizes:"
+msgstr ""
+
+#: single-object.php:82
+#: single-object.php:107
+#@ mk
+msgid "Product design:"
+msgstr ""
+
+#: single-object.php:89
+#: single-object.php:114
+#@ mk
+msgid "Implemented within the project:"
+msgstr ""
+
+#: single-object.php:98
+#@ mk
+msgid "Product features:"
+msgstr ""
+
+#: single-project.php:23
+#@ mk
+msgid "Next project"
+msgstr ""
+
+#: single-project.php:249
+#@ mk
+msgid "More about <br>MK production"
+msgstr ""
+
+#: single-project.php:251
+#@ mk
+msgid "More single project"
+msgstr ""
+
+#: single-project.php:257
+#@ mk
+msgid "Send a request for a miscalculation"
+msgstr ""
+
+#: single-project.php:258
+#@ mk
+msgid "To top"
+msgstr ""
+
+#: single.php:23
+#@ mk
+msgid "Previous:"
+msgstr ""
+
+#: single.php:24
+#@ mk
+msgid "Next:"
+msgstr ""
+
+#: template-parts/content-none.php:14
+#@ mk
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+#, php-format
+#@ mk
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+#@ mk
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:44
+#@ mk
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:25
+#: template-parts/content.php:53
+#@ mk
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-project.php:46
+#: template-parts/gutenberg/mk_last_projects.php:88
+#@ mk
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content.php:40
+#, php-format
+#@ mk
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/gutenberg/mk_contact.php:45
+#@ mk
+msgid "Showroom address:"
+msgstr ""
+
+#: template-parts/gutenberg/mk_contact.php:48
+#@ mk
+msgid "Get directions"
+msgstr ""
+
+#: template-parts/gutenberg/mk_contact.php:66
+#@ mk
+msgid "Work schedule:"
+msgstr ""
+
+#: template-parts/gutenberg/mk_last_projects.php:54
+#@ mk
+msgid "All projects"
+msgstr ""
+
+#: single-project.php:46
+#: template-parts/gutenberg/mk_project_info.php:39
+#@ mk
+msgid "Project author:"
+msgstr ""
+
+#: single-project.php:52
+#: template-parts/gutenberg/mk_project_info.php:43
+#@ mk
+msgid "Area:"
+msgstr ""
+
+#: single-project.php:58
+#: template-parts/gutenberg/mk_project_info.php:47
+#@ mk
+msgid "Location:"
+msgstr ""
+
+#: single-project.php:64
+#: template-parts/gutenberg/mk_project_info.php:51
+#@ mk
+msgid "The term of furniture production - "
+msgstr ""
+
+#: inc/calculator-form.php:26
+#@ mk
+msgid "Enter your name"
+msgstr ""
+
+#: inc/calculator-form.php:30
+#@ mk
+msgid "The phone was entered incorrectly"
+msgstr ""
+
+#: inc/calculator-form.php:34
+#@ mk
+msgid "The e-mail address was entered incorrectly"
+msgstr ""
+
+#: inc/calculator-form.php:42
+#@ mk
+msgid "Add a file"
+msgstr ""
+
+#: inc/calculator-form.php:45
+#@ mk
+msgid "up to 18 MB in size"
+msgstr ""
+
+#: inc/theme-customizer.php:246
+#@ mk
+msgid "Project Settings"
+msgstr ""
+
+#: inc/theme-customizer.php:260
+#@ mk
+msgid "Choose Production page"
+msgstr ""
+
+#: inc/gutenberg.php:126
+#@ default
+msgid "MK Partners"
+msgstr ""
+
+#: inc/gutenberg.php:127
+#@ default
+msgid "A custom partner block."
+msgstr ""
+
+#: single-project.php:256
+#@ mk
+msgid "We make cabinet and upholstered furniture according to the individual design of the client, taking into account all the wishes of the customer. We provide a full range of interior furnishing services: furniture design, development of drawings, measurement of premises, production of products, delivery, assembly and installation."
+msgstr ""
+
+#: template-parts/gutenberg/mk_partner.php:32
+#@ mk
+msgid "Add info partner"
+msgstr ""
+

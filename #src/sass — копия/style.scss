@@ -1,0 +1,41 @@
+/*!
+Theme Name: mk
+Theme URI: 
+Author: webchaos
+Author URI: https://web-chaos.com/
+Description: Description
+Version: 1.0.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: mk
+Tags: 
+*/
+
+
+@import "01-config/mixins";
+@import "01-config/fonts";
+@import "01-config/variable";
+
+@import "02-generic/normalize";
+@import "02-generic/box-sizing";
+
+@import "03-libs/bootstrap-grid-5";
+@import "03-libs/fancybox-3.5.7";
+@import "03-libs/swiper-bundle";
+@import "03-libs/fullpagescroll";
+@import "03-libs/select2";
+
+@import "04-content/main";
+@import "04-content/header";
+@import "04-content/menu";
+@import "04-content/footer";
+@import "04-content/tax-projects";
+@import "04-content/tax-catalog";
+@import "04-content/single-object";
+@import "04-content/single-project";
+@import "04-content/calc-form";
+@import "04-content/about-page";
+
+@import "05-gutenberg/all";
